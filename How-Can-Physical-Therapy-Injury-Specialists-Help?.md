@@ -10,6 +10,9 @@ Eliminate Physical Pain with Physical Therapy
 
 With the help of physical therapy, the patients will be able to eliminate and reduce pain with therapeutic exercises and varied physical therapy techniques. These exercises target the soft tissue and several joint mobilization and treatments like ultrasound, electrical stimulation, and taping. These methods help in relieving pain and resorting muscle to reduce any signs of pain. These therapies, when practiced regularly, can entirely get rid of the problem. The therapists will also offer guidance on lifestyle changes that may negatively impact the medical injury or problem.
 
+![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fwww.destinyowen.com%2Fwp-content%2Fgallery%2Fbefore-after-female%2Fbefore-after-f12.jpg&imgrefurl=https%3A%2F%2Fwww.destinyowen.com%2F&tbnid=ZezjexwtnwsEsM&vet=12ahUKEwifo-6mrZfzAhWmnUsFHaZLDJIQMygDegQIARAW..i&docid=qZKl0D0VqiqafM&w=1013&h=907&q=www.destinyowen.com%2F&hl=en&ved=2ahUKEwifo-6mrZfzAhWmnUsFHaZLDJIQMygDegQIARAW)
+
+
 Avoid Surgery with Physical Therapy
 
 Most patients with chronic pain and muscle-related issues fear that they might have to undergo Surgery. If some physical problem is left unchecked, it may require Surgery as ignorance can cause further tissue and muscle damage. When you get into physical therapy in the early days, it can eliminate Surgery. Physical therapy can also help those patients recover who have undergone Surgery recover.
